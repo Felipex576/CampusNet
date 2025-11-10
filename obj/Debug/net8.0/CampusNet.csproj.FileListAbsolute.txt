@@ -1,0 +1,14 @@
+C:\Users\Felipe\Desktop\Taller 2\CampusNet\bin\Debug\net8.0\CampusNet.exe
+C:\Users\Felipe\Desktop\Taller 2\CampusNet\bin\Debug\net8.0\CampusNet.deps.json
+C:\Users\Felipe\Desktop\Taller 2\CampusNet\bin\Debug\net8.0\CampusNet.runtimeconfig.json
+C:\Users\Felipe\Desktop\Taller 2\CampusNet\bin\Debug\net8.0\CampusNet.dll
+C:\Users\Felipe\Desktop\Taller 2\CampusNet\bin\Debug\net8.0\CampusNet.pdb
+C:\Users\Felipe\Desktop\Taller 2\CampusNet\obj\Debug\net8.0\CampusNet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Felipe\Desktop\Taller 2\CampusNet\obj\Debug\net8.0\CampusNet.AssemblyInfoInputs.cache
+C:\Users\Felipe\Desktop\Taller 2\CampusNet\obj\Debug\net8.0\CampusNet.AssemblyInfo.cs
+C:\Users\Felipe\Desktop\Taller 2\CampusNet\obj\Debug\net8.0\CampusNet.csproj.CoreCompileInputs.cache
+C:\Users\Felipe\Desktop\Taller 2\CampusNet\obj\Debug\net8.0\CampusNet.dll
+C:\Users\Felipe\Desktop\Taller 2\CampusNet\obj\Debug\net8.0\refint\CampusNet.dll
+C:\Users\Felipe\Desktop\Taller 2\CampusNet\obj\Debug\net8.0\CampusNet.pdb
+C:\Users\Felipe\Desktop\Taller 2\CampusNet\obj\Debug\net8.0\CampusNet.genruntimeconfig.cache
+C:\Users\Felipe\Desktop\Taller 2\CampusNet\obj\Debug\net8.0\ref\CampusNet.dll
